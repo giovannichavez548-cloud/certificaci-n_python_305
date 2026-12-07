@@ -1,0 +1,7 @@
+minutos = int(input("Ingresa el total de minutos: "))
+
+horas = minutos // 60
+minutos_restantes = minutos % 60
+
+print(f"Horas: {horas}")
+print(f"Minutos: {minutos_restantes}")
